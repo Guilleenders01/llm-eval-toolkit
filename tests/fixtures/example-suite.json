@@ -1,0 +1,18 @@
+{
+  "cases": [
+    {
+      "name": "capital-of-france",
+      "input": "What is the capital of France? Answer with just the city name.",
+      "expected": "Paris",
+      "grader": "exactMatch",
+      "tags": ["geography"]
+    },
+    {
+      "name": "mentions-key-terms",
+      "input": "Name two EU founding members.",
+      "expected": ["France", "Germany"],
+      "grader": "includesAll",
+      "tags": ["geography"]
+    }
+  ]
+}
