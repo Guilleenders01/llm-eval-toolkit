@@ -1,0 +1,30 @@
+{
+  "name": "llm-eval-toolkit",
+  "version": "0.1.0",
+  "description": "A small, dependency-free toolkit for evaluating LLM outputs against test cases, plus a retrying, rate-limited, logged Anthropic API client.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "llm-eval": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "eval:example": "tsx src/cli.ts examples/example-suite.json --mock"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@vitest/coverage-v8": "^2.0.5",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  }
+}
